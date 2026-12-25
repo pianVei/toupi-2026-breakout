@@ -2,7 +2,7 @@
 
 三条命，45 块砖。把最后一块打掉，别急着点 RETRY，等几秒就有惊喜。
 
-**[下载离线版 ZIP](https://github.com/pianVei/toupi-2026-breakout/archive/refs/heads/main.zip)** · [反馈 Bug](https://github.com/pianVei/toupi-2026-breakout/issues)
+**[直接在线玩](https://pianvei.github.io/toupi-2026-breakout/)** · **[下载离线版 ZIP](https://github.com/pianVei/toupi-2026-breakout/archive/refs/heads/main.zip)** · [反馈 Bug](https://github.com/pianVei/toupi-2026-breakout/issues)
 
 解压后用浏览器打开 `index.html` 就能玩。游戏和通关动画都在这一个文件里，无需安装或联网。推荐使用支持 H.264 视频的浏览器。
 
